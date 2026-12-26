@@ -1,0 +1,17 @@
+{
+  "name": "Özercan Mermer",
+  "short_name": "Özercan Mermer",
+  "description": "Çimstone, granit, porselen tezgah çeşitleri, her türlü mermer işleri, tamir tadilat ve bölgede tek traverten uygulama ile malzeme satışı.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#faf9f5",
+  "theme_color": "#0d231c",
+  "lang": "tr",
+  "icons": [
+    {
+      "src": "assets/img/logo-yuvarlak.webp",
+      "sizes": "512x512",
+      "type": "image/webp"
+    }
+  ]
+}

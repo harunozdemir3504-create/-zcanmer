@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Özel alan adınızı veya GitHub Pages adresinizi aldıktan sonra aşağıdaki adresi güncelleyin
+Sitemap: https://ozercanmermer.com/sitemap.xml

@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>İşlerimiz &amp; Galeri | Özercan Mermer — Tezgah, Traverten, Mezar &amp; Çeşme</title>
+  <meta name="description" content="Özercan Mermer tarafından tamamlanan Çimstone, granit, porselen mutfak tezgahları, mermer hayrat çeşmeleri, özel mezar çalışmaları ve taş numuneleri galerisi." />
+  <meta name="keywords" content="Özercan Mermer işlerimiz, granit mutfak tezgahı modelleri, porselen tezgah, Çimstone tezgah, mermer mezar modelleri, mermer hayrat çeşme, traverten uygulama, Ermenek mermer galeri" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#0d231c" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="tr_TR" />
+  <meta property="og:site_name" content="Özercan Mermer" />
+  <meta property="og:title" content="İşlerimiz &amp; Galeri | Özercan Mermer" />
+  <meta property="og:description" content="Çimstone, granit ve porselen tezgah uygulamaları, mermer mezar, hayrat çeşme ve doğal taş çalışmalarımızı inceleyin." />
+  <meta property="og:image" content="assets/img/porselen-cimstone-tezgah.webp" />
+
+  <link rel="icon" type="image/webp" href="assets/img/logo-yuvarlak.webp" />
+  <link rel="apple-touch-icon" href="assets/img/logo-yuvarlak.webp" />
+  <link rel="manifest" href="manifest.webmanifest" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="css/style.css" />
+  <script>if(localStorage.getItem('ozercan-theme')==='light')document.documentElement.dataset.theme='light';</script>
+</head>
+<body>
+
+  <!-- Üst Menü (Masaüstü ve Mobilde Doğrudan Görünür) -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand" aria-label="Özercan Mermer Ana Sayfa">
+        <img src="assets/img/logo-yuvarlak.webp" alt="Özercan Mermer Logosu" class="brand-logo" width="48" height="48" />
+        <div class="brand-text">
+          <span class="brand-name">ÖZERCAN MERMER</span>
+          <span class="brand-sub">Mermer • Granit • Porselen • Traverten</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Ana Navigasyon">
+        <ul class="nav-links">
+          <li><a href="index.html">Ana Sayfa</a></li>
+          <li><a href="isler.html" class="active">Koleksiyon</a></li>
+          <li><a href="hakkimizda.html">Hakkımızda</a></li>
+          <li><a href="iletisim.html">İletişim</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button id="themeToggle" class="theme-toggle" type="button" aria-label="Beyaz Mermer Temasına Geç" title="Beyaz Mermer">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Sayfa Başlığı -->
+    <section class="page-hero">
+      <div class="container">
+        <h1>Koleksiyon &amp; Uygulamalarımız</h1>
+        <p>
+          Çimstone, granit ve porselen tezgah uygulamaları, mermer hayrat çeşmeleri, özel mezar çalışmaları ve taş numunelerimiz. Fotoğraflara tıklayarak tam ekran inceleyebilirsiniz.
+        </p>
+      </div>
+    </section>
+
+    <!-- Filtreli Galeri -->
+    <section class="section">
+      <div class="container">
+        <div class="filter-bar" role="tablist" aria-label="Çalışma Kategorileri">
+          <button class="filter-btn active" data-filter="all" type="button">Tümü (15)</button>
+          <button class="filter-btn" data-filter="tezgah" type="button">Mutfak Tezgahları (3)</button>
+          <button class="filter-btn" data-filter="cesme" type="button">Hayrat &amp; Çeşmeler (3)</button>
+          <button class="filter-btn" data-filter="mezar" type="button">Mermer Mezarlar (6)</button>
+          <button class="filter-btn" data-filter="numune" type="button">Taş Numuneleri (3)</button>
+        </div>
+
+        <div class="gallery-grid" id="worksGallery">
+          <!-- TEZGAHLAR -->
+          <article class="work-card reveal" data-category="tezgah">
+            <div class="work-thumb">
+              <img src="assets/img/porselen-cimstone-tezgah.webp" alt="Beyaz damarlı porselen ve Çimstone mutfak tezgahı ile alın kaplama" loading="lazy" />
+              <span class="work-tag">Porselen / Çimstone</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Calacatta Damarlı Porselen Tezgah</h3>
+              <p>Tezgah altı ankastre evye kesimi ve duvar arası bütünleşik mermer görünümlü alın kaplama.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="tezgah">
+            <div class="work-thumb">
+              <img src="assets/img/granit-mutfak-tezgahi.webp" alt="Gri benekli granit mutfak tezgahı ve süpürgelik uygulaması" loading="lazy" />
+              <span class="work-tag">Granit Tezgah</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Gri Kristal Granit Mutfak Tezgahı</h3>
+              <p>Yüksek ısıya ve darbelere dayanıklı doğal granit tezgah, evye kesimi ve süpürgelik montajı.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="tezgah">
+            <div class="work-thumb">
+              <img src="assets/img/siyah-granit-tezgah.webp" alt="Siyah parlak granit mutfak tezgahı, oval evye ve ocak kesimi" loading="lazy" />
+              <span class="work-tag">Siyah Granit</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Siyah Parlak Granit Tezgah</h3>
+              <p>Modern mutfaklar için oval evye ve ankastre ocak boşluklu parlak siyah granit uygulama.</p>
+            </div>
+          </article>
+
+          <!-- HAYRAT & ÇEŞMELER -->
+          <article class="work-card reveal" data-category="cesme">
+            <div class="work-thumb">
+              <img src="assets/img/mermer-hayrat-cesme-1.webp" alt="Özercan Mermer imzalı beyaz mermer ve patlatma taşlı hayrat çeşme" loading="lazy" />
+              <span class="work-tag">Hayrat Çeşme</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Doğal Taş Detaylı Mermer Hayrat</h3>
+              <p>Beyaz mermer ana gövde, kahverengi doğal taş paneller ve yerinde beton kaide uygulaması.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="cesme">
+            <div class="work-thumb">
+              <img src="assets/img/mermer-hayrat-cesme-2.webp" alt="Özercan Mermer beyaz mermer hayrat çeşmesi detay görünüm" loading="lazy" />
+              <span class="work-tag">Hayrat Çeşme</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Özel Kitabeli Hayrat Çeşmesi</h3>
+              <p>Dış mekana tam dayanıklı mermer yalak, dekoratif bordür ve net kitabe işçiliği.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="cesme">
+            <div class="work-thumb">
+              <img src="assets/img/mermer-hayrat-cesme-3.webp" alt="Çift musluklu beyaz ve gri damarlı mermer hayrat çeşmesi" loading="lazy" />
+              <span class="work-tag">Hayrat Çeşme</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Çift Musluklu Mermer Çeşme</h3>
+              <p>Geniş yalaklı, mermer oturaklı ve siyah granit köşe detaylı çift musluklu hayrat çeşme.</p>
+            </div>
+          </article>
+
+          <!-- MERMER MEZARLAR -->
+          <article class="work-card reveal" data-category="mezar">
+            <div class="work-thumb">
+              <img src="assets/img/mermer-mezar-ozel-1.webp" alt="Siyah granit lazer portre işlemeli ve beyaz mermerli mezar yapımı" loading="lazy" />
+              <span class="work-tag">Özel Mezar</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Lazer İşlemeli Granit &amp; Mermer Mezar</h3>
+              <p>Siyah granit paneller üzerine özel lazer işleme, beyaz mermer çerçeve ve mermer oturak.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="mezar">
+            <div class="work-thumb">
+              <img src="assets/img/mermer-mezar-ozel-2.webp" alt="Sütunlu siyah granit ve beyaz mermer tek kişilik mezar" loading="lazy" />
+              <span class="work-tag">Sütunlu Mezar</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Sütunlu Siyah Granit Mezar</h3>
+              <p>Dekoratif mermer sütunlu baş taşı, siyah granit yan kaplama, vazolar ve suluk detayı.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="mezar">
+            <div class="work-thumb">
+              <img src="assets/img/mermer-mezar-cift-1.webp" alt="Gri damarlı mermer çift kişilik aile mezarı uygulaması" loading="lazy" />
+              <span class="work-tag">Aile Mezarı</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Gri Damarlı Çift Kişilik Aile Mezarı</h3>
+              <p>Koyu gri mermer gövde, uyumlu baş taşları ve mermer vazo detaylarıyla çift kişilik tasarım.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="mezar">
+            <div class="work-thumb">
+              <img src="assets/img/mermer-mezar-cift-2.webp" alt="Beyaz mermer çift kişilik sade aile mezarı" loading="lazy" />
+              <span class="work-tag">Aile Mezarı</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Beyaz Mermer Çift Kişilik Mezar</h3>
+              <p>Sade, şık ve uzun ömürlü beyaz mermer çift kişilik aile mezarı ve beton temel çalışması.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="mezar">
+            <div class="work-thumb">
+              <img src="assets/img/mermer-mezar-cift-3.webp" alt="Koyu mermer gövdeli ve beyaz küpeşteli çift mezar" loading="lazy" />
+              <span class="work-tag">Aile Mezarı</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Koyu Mermer &amp; Beyaz Küpeşte Mezar</h3>
+              <p>Kontrast beyaz küpeşte çerçeveli, koyu gri damarlı mermer ikili mezar uygulaması.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="mezar">
+            <div class="work-thumb">
+              <img src="assets/img/mermer-mezar-tasarim.webp" alt="Özel gül ve ağaç motif işlemeli beyaz mermer mezar tasarımı" loading="lazy" />
+              <span class="work-tag">Özel Tasarım</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Özel Motifli Beyaz Mermer Mezar</h3>
+              <p>Zarif floral ve ağaç motif işlemeleri, mermer vazolar ve fener detaylı özel tasarım.</p>
+            </div>
+          </article>
+
+          <!-- TAŞ NUMUNELERİ -->
+          <article class="work-card reveal" data-category="numune">
+            <div class="work-thumb">
+              <img src="assets/img/granit-numune-koyu.webp" alt="Koyu gri siyah kristal dokulu granit taş numunesi" loading="lazy" />
+              <span class="work-tag">Taş Numunesi</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Koyu Kristal Granit Dokusu</h3>
+              <p>Mutfak tezgahları ve yoğun kullanımlı yüzeyler için çizilmeye dirençli granit seçeneği.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="numune">
+            <div class="work-thumb">
+              <img src="assets/img/granit-numune-acik.webp" alt="Açık gri beyaz benekli granit numunesi" loading="lazy" />
+              <span class="work-tag">Taş Numunesi</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Açık Gri İnci Granit Dokusu</h3>
+              <p>Tezgah, denizlik ve merdiven basamaklarında ferah görünüm sunan doğal granit.</p>
+            </div>
+          </article>
+
+          <article class="work-card reveal" data-category="numune">
+            <div class="work-thumb">
+              <img src="assets/img/granit-numune-klasik.webp" alt="Klasik siyah beyaz benekli granit taş numunesi" loading="lazy" />
+              <span class="work-tag">Taş Numunesi</span>
+              <span class="work-zoom-hint" aria-hidden="true">+</span>
+            </div>
+            <div class="work-body">
+              <h3>Klasik Benekli Granit Dokusu</h3>
+              <p>Her dolap rengiyle uyum sağlayan zamansız, leke göstermeyen granit numunemiz.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Tam Ekran Fotoğraf Görüntüleyici (Lightbox) -->
+  <div id="lightbox" class="lightbox" role="dialog" aria-modal="true" aria-label="Fotoğraf Önizleme">
+    <button id="lightboxClose" class="lightbox-btn lightbox-close" aria-label="Kapat">&times;</button>
+    <button id="lightboxPrev" class="lightbox-btn lightbox-prev" aria-label="Önceki Fotoğraf">&#8249;</button>
+    <div class="lightbox-content">
+      <img id="lightboxImg" src="" alt="" />
+      <div class="lightbox-caption">
+        <h3 id="lightboxTitle"></h3>
+        <p id="lightboxDesc"></p>
+      </div>
+    </div>
+    <button id="lightboxNext" class="lightbox-btn lightbox-next" aria-label="Sonraki Fotoğraf">&#8250;</button>
+  </div>
+
+  <!-- Alt Bilgi (Footer) -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="index.html" class="brand">
+            <img src="assets/img/logo-yuvarlak.webp" alt="Özercan Mermer Logo" class="brand-logo" width="52" height="52" loading="lazy" />
+            <div class="brand-text">
+              <span class="brand-name">ÖZERCAN MERMER</span>
+              <span class="brand-sub">Güvenilir Doğal Taş Ustalığı</span>
+            </div>
+          </a>
+          <p>
+            Çimstone, granit ve porselen tezgah çeşitleri, her türlü mermer işleri, tamir tadilat ve bölgede tek traverten uygulama ile malzeme satışı.
+          </p>
+        </div>
+
+        <div class="footer-col">
+          <h4>Sayfalar</h4>
+          <ul>
+            <li><a href="index.html">Ana Sayfa</a></li>
+            <li><a href="isler.html">Koleksiyon</a></li>
+            <li><a href="hakkimizda.html">Hakkımızda</a></li>
+            <li><a href="iletisim.html">İletişim</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hizmetlerimiz</h4>
+          <ul>
+            <li><a href="isler.html">Çimstone, Granit &amp; Porselen Tezgah</a></li>
+            <li><a href="iletisim.html">Traverten Uygulama &amp; Satış</a></li>
+            <li><a href="isler.html">Mermer Mezar &amp; Hayrat Çeşme</a></li>
+            <li><a href="iletisim.html">Mermer Tamir &amp; Tadilat</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>İletişim</h4>
+          <ul>
+            <li><strong>Tel:</strong> <a href="tel:+905539576970">0553 957 69 70</a></li>
+            <li><strong>Adres:</strong> Habib Mah. No: 16/1, Güneyyurt Kasabası, Ermenek / Karaman</li>
+            <li><strong>Çalışma:</strong> Pazartesi – Cumartesi, 08:00 – 19:00</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>© 2026 Özercan Mermer. Tüm hakları saklıdır.</span>
+        <span>Güneyyurt • Ermenek • Karaman</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Sağ Alt Köşe Sabit WhatsApp Butonu -->
+  <a href="https://wa.me/905539576970?text=Merhaba%20%C3%96zercan%20Mermer%2C%20fiyat%20bilgisi%20almak%20istiyorum." target="_blank" rel="noopener noreferrer" class="wa-float" aria-label="WhatsApp ile İletişime Geç">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+  </a>
+
+  <script src="js/main.js" defer></script>
+</body>
+</html>
